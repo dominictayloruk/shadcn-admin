@@ -25,12 +25,11 @@ export default function LongText({
 }: Props) {
   const [isOverflown, setIsOverflown] = useState(false)
 
+  // Only a rendered element drives the state: ignore unmount (null) and the
+  // copy hidden by the responsive classes, which would otherwise flip it back.
   const ref = useCallback((node: HTMLDivElement | null) => {
-    if (node && checkOverflow(node)) {
-      setIsOverflown(true)
-    } else {
-      setIsOverflown(false)
-    }
+    if (!node || node.offsetWidth === 0) return
+    setIsOverflown(checkOverflow(node))
   }, [])
 
   if (!isOverflown)
