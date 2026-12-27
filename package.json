@@ -63,7 +63,7 @@
     "@faker-js/faker": "^10.6.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@tanstack/react-query-devtools": "^5.108.8",
-    "@tanstack/router-devtools": "^1.167.5",
+    "@tanstack/router-devtools": "^1.167.7",
     "@tanstack/router-plugin": "^1.170.3",
     "@types/js-cookie": "^3.0.6",
     "@types/node": "^26.6.12",
