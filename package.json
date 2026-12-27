@@ -62,7 +62,7 @@
     "@biomejs/biome": "^2.6.12",
     "@faker-js/faker": "^10.6.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tanstack/react-query-devtools": "^5.108.8",
+    "@tanstack/react-query-devtools": "^5.108.9",
     "@tanstack/router-devtools": "^1.167.5",
     "@tanstack/router-plugin": "^1.170.1",
     "@types/js-cookie": "^3.0.6",
